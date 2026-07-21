@@ -37,6 +37,7 @@ android {
     }
 }
 
+
 dependencies {
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.activity.compose)
@@ -53,4 +54,18 @@ dependencies {
     androidTestImplementation(libs.androidx.junit)
     debugImplementation(libs.androidx.compose.ui.test.manifest)
     debugImplementation(libs.androidx.compose.ui.tooling)
+
+    val lifecycle_version = "2.10.0"
+
+//ViewModel
+    implementation("androidx.lifecycle:lifecycle-viewmodel
+            ktx:$lifecycle_version")
+    implementation("androidx.lifecycle:lifecycle-viewmodel
+            compose:$lifecycle_version")
+
+//Retrofit
+    implementation ("com.google.code.gson:gson:2.9.1")
+    implementation ("com.squareup.retrofit2:retrofit:2.9.0")
+    implementation ("com.squareup.retrofit2:converter-gson:2.9.0")
+
 }
